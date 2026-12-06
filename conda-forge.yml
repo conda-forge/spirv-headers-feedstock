@@ -10,5 +10,8 @@ github:
 test: native_and_emulated
 bot:
   automerge: true
+  version_updates:
+    exclude:
+      - 2026.08.0
 conda_install_tool: pixi
 conda_build_tool: rattler-build
